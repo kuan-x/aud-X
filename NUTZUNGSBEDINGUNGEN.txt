@@ -17,3 +17,5 @@ Verwendete Komponenten:
   VST ist eine Marke der Steinberg Media Technologies GmbH.
 - Schrift Manrope (SIL Open Font License 1.1, siehe Manrope-OFL.txt)
 - Schrift JetBrains Mono (SIL Open Font License 1.1, siehe JetBrainsMono-OFL.txt)
+- CLAP SDK und clap-juce-extensions (MIT-Lizenz, Copyright (c) 2021 Alexandre Bique
+  und die Autoren von clap-juce-extensions)
