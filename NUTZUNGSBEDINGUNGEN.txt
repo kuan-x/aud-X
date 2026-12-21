@@ -1,0 +1,19 @@
+aud-X – Nutzungsbedingungen (Freeware)
+
+aud-X ist kostenlos. Du darfst es privat und für deine eigenen Produktionen
+nutzen, auch kommerziell (die Sounds, die du damit machst, gehören dir).
+
+Nicht erlaubt: aud-X verkaufen, verändern, zurückentwickeln oder unter
+anderem Namen weitergeben. Bitte teile statt der Datei lieber den Link zur
+offiziellen Download-Seite, damit alle immer die aktuelle Version bekommen.
+
+aud-X wird ohne Gewähr bereitgestellt ("wie besehen"). Für Schäden oder
+Datenverlust durch die Nutzung wird keine Haftung übernommen, soweit
+gesetzlich zulässig.
+
+Verwendete Komponenten:
+- JUCE Framework (JUCE-Lizenz)
+- VST3 SDK, Steinberg Media Technologies GmbH (MIT-Lizenz, siehe VST3_SDK-MIT.txt)
+  VST ist eine Marke der Steinberg Media Technologies GmbH.
+- Schrift Manrope (SIL Open Font License 1.1, siehe Manrope-OFL.txt)
+- Schrift JetBrains Mono (SIL Open Font License 1.1, siehe JetBrainsMono-OFL.txt)
