@@ -1,8 +1,20 @@
+<div align="center">
+
 # aud-X
 
-**Kostenlose Kicks für Hardtekk, Hardstyle & Co. – für FL Studio, Ableton, Logic und alle anderen.**
+### Sieben Werkzeuge. Ein Plugin. Dein ganzer Hard-Dance-Workflow an einem Ort.
+
+**Kostenlos · komplett lokal · für FL Studio, Ableton, Logic und jede andere DAW**
+
+[![Neueste Version](https://img.shields.io/github/v/release/kuan-x/aud-X?label=Version&color=8C7BFF&style=for-the-badge)](https://github.com/kuan-x/aud-X/releases/latest)
+![Windows · Mac · Linux](https://img.shields.io/badge/Windows%20·%20Mac%20·%20Linux-39FF88?style=for-the-badge&labelColor=1a1530)
+![VST3 · AU · CLAP · LV2](https://img.shields.io/badge/VST3%20·%20AU%20·%20CLAP%20·%20LV2-1a1530?style=for-the-badge)
 
 ![aud-X](bilder/aud-X.png)
+
+</div>
+
+---
 
 ## ⬇️ Herunterladen
 
@@ -12,7 +24,64 @@
 | 🍎 **Mac** (Apple M1–M4 und Intel, ab macOS 11) | [**aud-X für Mac**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-macOS.pkg) |
 | 🐧 **Linux** | [**aud-X für Linux**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-Linux.tar.gz) |
 
-Kein Konto, keine Anmeldung, kostenlos. Der Installer packt aud-X automatisch dorthin, wo deine DAW nach Plugins sucht.
+Kein Konto, keine Anmeldung, kein Abo. **Die Links bleiben immer gleich** und liefern automatisch die neueste Version.
+
+---
+
+## Das Problem
+
+Wer Hardtekk, Hardstyle oder Rawstyle produziert, kennt das: Für eine Kick, eine Bassline und ein paar Effekte hast du schnell **sieben verschiedene Plugins** offen. Sieben Installer, sieben Oberflächen, sieben Bedienkonzepte, sieben Mal Tempo und Tonart einstellen. Du springst zwischen Fenstern hin und her, exportierst, importierst, suchst Dateien im Explorer, und irgendwann ist die Idee weg.
+
+## Die Lösung: aud-X
+
+aud-X packt die Werkzeuge, die du für einen Track wirklich brauchst, in **ein einziges Plugin**. Eine Installation, eine Oberfläche, ein Bedienkonzept. Links wählst du die Abteilung, ein Rechtsklick öffnet das Funktionsrad und bringt dich überall hin. Fertige Sounds ziehst du direkt in deine DAW.
+
+![Funktionsrad](bilder/aud-X-rad.png)
+
+### Sieben Abteilungen
+
+| | Abteilung | Was sie macht | Stand |
+|---|---|---|---|
+| 01 | **Kickbuilder** | Kicks für Hardtekk, Hardstyle, Rawstyle, Industrial, Hardcore, Uptempo und Techno. Click, Body, Tail, Sub und Verzerrung live formen. | ✅ **verfügbar** |
+| 02 | **Autobass** | schreibt die Bassline passend zu Kick und Tonart | 🔜 in Arbeit |
+| 03 | **Sample Generator** | erzeugt frische One-Shots und Loops | 🔜 in Arbeit |
+| 04 | **FX Suite** | Riser, Impacts und Downlifter auf Knopfdruck | 🔜 in Arbeit |
+| 05 | **BPM & Time** | erkennt Tempo und Tonart und legt Audio sauber ins Raster | 🔜 in Arbeit |
+| 06 | **Synth** | Leads, Screeches und Pads | 🔜 in Arbeit |
+| 07 | **Local Remover** | trennt jeden Track in seine Stems, ohne Cloud | 🔜 in Arbeit |
+
+Neue Abteilungen kommen per Update dazu: über denselben Link neu laden und drüberinstallieren.
+
+---
+
+## Warum aud-X statt sieben einzelner Plugins?
+
+| | Sieben einzelne Plugins | **aud-X** |
+|---|---|---|
+| Installation | sieben Installer, sieben Ordner | **ein Installer** |
+| Bedienung | sieben verschiedene Oberflächen | **ein Look, ein Funktionsrad** |
+| Weg in die DAW | exportieren, Datei suchen, importieren | **direkt in die Playlist ziehen** |
+| Kosten | schnell mehrere hundert Euro | **kostenlos** |
+| Internet | oft Konto, Lizenz-Server oder Cloud | **komplett offline** |
+| Updates | sieben Mal prüfen | **ein Link, immer die neueste Version** |
+
+### So sparst du Zeit
+
+- **Vorhören mit einem Klick**, auch ohne MIDI-Keyboard. Du hörst jede Änderung sofort.
+- **Stil wählen statt bei null anfangen:** Jeder Stil ist ein durchdachter Startpunkt. Beim Wechsel gleiten alle Regler sichtbar zu den neuen Werten, so lernst du nebenbei, was einen Stil ausmacht.
+- **Ziehen statt exportieren:** Die Kick landet per Drag-and-drop direkt im Kanal oder in der Playlist.
+- **Export in jeder Form:** WAV oder AIFF, als komplette Kick, nur Punch oder nur Tail, dazu ein MIDI-Pattern. Für Layering, Resampling oder deine Sample-Library.
+- **Alles sichtbar:** Wellenform, Spektrum, Pegel, LUFS und True Peak laufen live mit. Du siehst, was du hörst.
+- **Tempo aus der DAW:** aud-X übernimmt das Tempo deines Projekts automatisch.
+
+### Gebaut für Producer
+
+- **Komplett lokal.** Keine Cloud, kein Konto, kein Tracking. Deine Sounds bleiben deine.
+- **Läuft überall:** Windows, Mac (Apple Silicon und Intel) und Linux, als VST3, AU, CLAP, LV2 oder als eigenständige App ohne DAW.
+- **Geprüft:** Jede Version durchläuft vor der Veröffentlichung automatische Tests und die Standard-Prüfwerkzeuge für Plugins (pluginval, auval, clap-validator).
+- **Dunkles Design**, das in jeder DAW gut aussieht, mit weichen Animationen. Wer es ruhiger mag, stellt sie im Zahnrad-Menü herunter.
+
+---
 
 ## Installieren
 
@@ -40,26 +109,13 @@ Entpacken und im Ordner `./install.sh` starten (kein sudo nötig).
 | **REAPER** | *Options → Preferences → Plug-ins → VST → **Re-scan***. Dann *Insert → Virtual instrument*. |
 | **Ardour** (Linux) | Im Plugin-Manager neu scannen, dann als LV2 oder VST3 einfügen. |
 
-**Plugin-Formate:** VST3 (Windows, Mac, Linux) · AU (Mac, für Logic/GarageBand) · CLAP (Windows, Mac, Linux, z. B. für Bitwig/REAPER) · LV2 (Linux). Pro Tools (AAX) folgt später.
+**Plugin-Formate:** VST3 (Windows, Mac, Linux) · AU (Mac, für Logic/GarageBand) · CLAP (Windows, Mac, Linux) · LV2 (Linux). Pro Tools (AAX) folgt später.
 
-Du kannst aud-X auch **ohne DAW** starten: über das Desktop-Symbol (Windows), unter Programme (Mac) oder im Startmenü (Linux).
-
-## Was kann aud-X?
-
-- **Kickbuilder:** Stil wählen (Hardtekk, Hardstyle, Rawstyle, Industrial, Hardcore, Uptempo, Techno) und Click, Body, Tail, Sub und Verzerrung live formen
-- **Vorhören** mit einem Klick, auch ohne MIDI-Keyboard
-- **Ziehen → DAW:** die Kick direkt in einen Kanal oder die Playlist ziehen
-- **Export** als WAV oder AIFF, komplett oder nur Punch bzw. Tail, plus MIDI
-- **Rechtsklick** öffnet das Funktionsrad
-- Läuft **komplett lokal**, ohne Internet, ohne Cloud
-
-![Funktionsrad](bilder/aud-X-rad.png)
-
-Weitere Abteilungen (Autobass, Sample Generator, FX Suite, BPM & Time, Synth, Local Remover) kommen mit den nächsten Updates.
+Ohne DAW startest du aud-X über das Desktop-Symbol (Windows), unter *Programme* (Mac) oder im Startmenü (Linux).
 
 ## Updates
 
-Einfach wieder über den Download-Link oben die neue Version holen und drüberinstallieren. Deine Projekte bleiben erhalten.
+Über denselben Download-Link die neue Version holen und drüberinstallieren. Deine Projekte und Presets bleiben erhalten. Was sich geändert hat, steht unter [Versionen](https://github.com/kuan-x/aud-X/releases). Welche Version du hast, steht in aud-X unten links.
 
 ## Deinstallieren
 
@@ -69,4 +125,10 @@ Einfach wieder über den Download-Link oben die neue Version holen und drüberin
 
 ---
 
-aud-X ist kostenlose Freeware, siehe [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.txt). Erstellt mit JUCE. VST ist eine Marke der Steinberg Media Technologies GmbH. Logic Pro, GarageBand und Audio Units sind Marken von Apple Inc.
+<div align="center">
+
+**aud-X. Gebaut für Producer.**
+
+</div>
+
+aud-X ist kostenlose Freeware, siehe [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.txt). Erstellt mit JUCE. VST ist eine Marke der Steinberg Media Technologies GmbH. Logic Pro, GarageBand und Audio Units sind Marken von Apple Inc. Alle anderen genannten Programmnamen sind Marken ihrer jeweiligen Inhaber.
