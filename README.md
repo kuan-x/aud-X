@@ -40,17 +40,26 @@ aud-X packt die Werkzeuge, die du für einen Track wirklich brauchst, in **ein e
 
 ### Sieben Abteilungen
 
-| | Abteilung | Was sie macht | Stand |
-|---|---|---|---|
-| 01 | **Kickbuilder** | Kicks für Hardtekk, Hardstyle, Rawstyle, Industrial, Hardcore, Uptempo und Techno. Click, Body, Tail, Sub und Verzerrung live formen. | ✅ **verfügbar** |
-| 02 | **Autobass** | schreibt die Bassline passend zu Kick und Tonart | 🔜 in Arbeit |
-| 03 | **Sample Generator** | erzeugt frische One-Shots und Loops | 🔜 in Arbeit |
-| 04 | **FX Suite** | Riser, Impacts und Downlifter auf Knopfdruck | 🔜 in Arbeit |
-| 05 | **BPM & Time** | erkennt Tempo und Tonart und legt Audio sauber ins Raster | 🔜 in Arbeit |
-| 06 | **Synth** | Leads, Screeches und Pads | 🔜 in Arbeit |
-| 07 | **Local Remover** | trennt jeden Track in seine Stems, ohne Cloud | 🔜 in Arbeit |
+| | Abteilung | Was sie macht |
+|---|---|---|
+| 01 | **Kickbuilder** | Kicks für Hardtekk, Hardstyle, Rawstyle, Industrial, Hardcore, Uptempo und Techno. Click, Body, Tail, Sub und Verzerrung live formen. |
+| 02 | **Autobass** | schreibt die Bassline in deiner Tonart und lässt der Kick automatisch Platz: Hardtekk Rolling, Hardstyle Offbeat, Rawstyle, Uptempo, Techno, Reverse-Bass. Per MIDI spielbar, Export als Audio und MIDI. |
+| 03 | **Sample Generator** | 16 Pads mit frischen One-Shots (Snare, Clap, Hats, Ride, Crash, Toms, Snap, Zap …) und BPM-synchrone Loops bis zum Snare-Roll. Ein Klick auf „Würfeln“ und das ganze Kit ist neu. |
+| 04 | **FX Suite** | Riser, Uplifter, Downlifter, Impact, Reverse-Crash, Sweeps, Snare-Roll und Sub-Drop, exakt 1 bis 8 Takte lang, in Tempo und Tonart. |
+| 05 | **BPM & Time** | Datei reinziehen: erkennt Tempo und Tonart, streckt auf dein Tempo ohne Tonhöhenänderung, transponiert ohne Längenänderung und schneidet aufs Raster. |
+| 06 | **Synth** | polyphoner Synthesizer für Hardstyle-Leads, Screeches, Rawstyle-Leads, Pads und Plucks, mit Supersaw, Filter, LFO und Effekten. Per MIDI spielbar. |
+| 07 | **Local Remover** | trennt einen Song in Drums, Bass, Gesang und Rest (oder Gesang / Instrumental). Komplett auf deinem Rechner, ohne Cloud. |
 
-Neue Abteilungen kommen per Update dazu: über denselben Link neu laden und drüberinstallieren.
+Alle sieben Abteilungen sind ab Version 1.0.2 drin. Weitere Verbesserungen kommen per Update: über denselben Link neu laden und drüberinstallieren.
+
+<table>
+<tr><td><img src="bilder/autobass.png" alt="Autobass"></td><td><img src="bilder/sample_generator.png" alt="Sample Generator"></td></tr>
+<tr><td align="center"><b>Autobass</b></td><td align="center"><b>Sample Generator</b></td></tr>
+<tr><td><img src="bilder/fx_suite.png" alt="FX Suite"></td><td><img src="bilder/bpm_time.png" alt="BPM &amp; Time"></td></tr>
+<tr><td align="center"><b>FX Suite</b></td><td align="center"><b>BPM &amp; Time</b></td></tr>
+<tr><td><img src="bilder/synth.png" alt="Synth"></td><td><img src="bilder/local_remover.png" alt="Local Remover"></td></tr>
+<tr><td align="center"><b>Synth</b></td><td align="center"><b>Local Remover</b></td></tr>
+</table>
 
 ---
 
@@ -72,7 +81,8 @@ Neue Abteilungen kommen per Update dazu: über denselben Link neu laden und drü
 - **Ziehen statt exportieren:** Die Kick landet per Drag-and-drop direkt im Kanal oder in der Playlist.
 - **Export in jeder Form:** WAV oder AIFF, als komplette Kick, nur Punch oder nur Tail, dazu ein MIDI-Pattern. Für Layering, Resampling oder deine Sample-Library.
 - **Alles sichtbar:** Wellenform, Spektrum, Pegel, LUFS und True Peak laufen live mit. Du siehst, was du hörst.
-- **Tempo aus der DAW:** aud-X übernimmt das Tempo deines Projekts automatisch.
+- **Ein Tempo, eine Tonart für alles:** Oben einmal einstellen (oder das Tempo aus der DAW übernehmen), und Autobass, FX Suite, Synth und Sample Generator arbeiten alle darin. Kein siebenfaches Einstellen mehr.
+- **Vom Song zum Material:** Track in BPM & Time ziehen, Tempo und Tonart mit einem Klick für die ganze Suite übernehmen, im Local Remover in Stems zerlegen.
 
 ### Gebaut für Producer
 
