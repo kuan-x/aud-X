@@ -21,7 +21,7 @@
 | Dein Computer | Download |
 |---|---|
 | 🪟 **Windows** 10/11 | [**aud-X für Windows**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-Windows-Setup.exe) |
-| 🍎 **Mac** (Apple M1–M4 und Intel, ab macOS 11) | [**aud-X für Mac**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-macOS.pkg) |
+| 🍎 **Mac** (Apple M1–M4 und Intel, ab macOS 11) | [**aud-X für Mac**](https://github.com/kuan-x/aud-X/releases/download/v1.0.2/aud-X-macOS.pkg) · Version 1.0.2, das Update auf 1.0.3 folgt |
 | 🐧 **Linux** | [**aud-X für Linux**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-Linux.tar.gz) |
 
 Kein Konto, keine Anmeldung, kein Abo. **Die Links bleiben immer gleich** und liefern automatisch die neueste Version.
@@ -88,7 +88,7 @@ Alle sieben Abteilungen sind ab Version 1.0.2 drin. Weitere Verbesserungen komme
 
 - **Komplett lokal.** Keine Cloud, kein Konto, kein Tracking. Deine Sounds bleiben deine.
 - **Läuft überall:** Windows, Mac (Apple Silicon und Intel) und Linux, als VST3, AU, CLAP, LV2 oder als eigenständige App ohne DAW.
-- **Geprüft:** Jede Version durchläuft vor der Veröffentlichung automatische Tests und die Standard-Prüfwerkzeuge für Plugins (pluginval, auval, clap-validator).
+- **Geprüft:** Jede Version durchläuft vor der Veröffentlichung automatische Tests und das Standard-Prüfwerkzeug für Plugins (pluginval, strengste Stufe), die Mac-Version zusätzlich Apples auval.
 - **Dunkles Design**, das in jeder DAW gut aussieht, mit weichen Animationen. Wer es ruhiger mag, stellt sie im Zahnrad-Menü herunter.
 
 ---
