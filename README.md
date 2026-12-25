@@ -21,7 +21,7 @@
 | Dein Computer | Download |
 |---|---|
 | 🪟 **Windows** 10/11 | [**aud-X für Windows**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-Windows-Setup.exe) |
-| 🍎 **Mac** (Apple M1–M4 und Intel, ab macOS 11) | [**aud-X für Mac**](https://github.com/kuan-x/aud-X/releases/download/v1.0.2/aud-X-macOS.pkg) · Version 1.0.2, das Update auf 1.0.3 folgt |
+| 🍎 **Mac** (Apple M1–M4 und Intel, ab macOS 11) | [**aud-X für Mac**](https://github.com/kuan-x/aud-X/releases/download/v1.0.2/aud-X-macOS.pkg) · Version 1.0.2, das Update auf 1.0.4 folgt |
 | 🐧 **Linux** | [**aud-X für Linux**](https://github.com/kuan-x/aud-X/releases/latest/download/aud-X-Linux.tar.gz) |
 
 Kein Konto, keine Anmeldung, kein Abo. **Die Links bleiben immer gleich** und liefern automatisch die neueste Version.
@@ -50,7 +50,7 @@ aud-X packt die Werkzeuge, die du für einen Track wirklich brauchst, in **ein e
 | 06 | **Synth** | polyphoner Synthesizer für Hardstyle-Leads, Screeches, Rawstyle-Leads, Pads und Plucks, mit Supersaw, Filter, LFO und Effekten. Per MIDI spielbar. |
 | 07 | **Local Remover** | trennt einen Song in Drums, Bass, Gesang und Rest (oder Gesang / Instrumental). Komplett auf deinem Rechner, ohne Cloud. |
 
-Alle sieben Abteilungen sind ab Version 1.0.2 drin. Weitere Verbesserungen kommen per Update: über denselben Link neu laden und drüberinstallieren.
+Alle sieben Abteilungen sind ab Version 1.0.2 drin. Ab Version 1.0.4 kommen Verbesserungen von selbst: aud-X sucht beim Öffnen nach Updates und lädt sie automatisch herunter.
 
 <table>
 <tr><td><img src="bilder/autobass.png" alt="Autobass"></td><td><img src="bilder/sample_generator.png" alt="Sample Generator"></td></tr>
@@ -72,7 +72,7 @@ Alle sieben Abteilungen sind ab Version 1.0.2 drin. Weitere Verbesserungen komme
 | Weg in die DAW | exportieren, Datei suchen, importieren | **direkt in die Playlist ziehen** |
 | Kosten | schnell mehrere hundert Euro | **kostenlos** |
 | Internet | oft Konto, Lizenz-Server oder Cloud | **komplett offline** |
-| Updates | sieben Mal prüfen | **ein Link, immer die neueste Version** |
+| Updates | sieben Mal prüfen | **automatisch: aud-X lädt neue Versionen selbst** |
 
 ### So sparst du Zeit
 
@@ -125,7 +125,14 @@ Ohne DAW startest du aud-X über das Desktop-Symbol (Windows), unter *Programme*
 
 ## Updates
 
-Über denselben Download-Link die neue Version holen und drüberinstallieren. Deine Projekte und Presets bleiben erhalten. Was sich geändert hat, steht unter [Versionen](https://github.com/kuan-x/aud-X/releases). Welche Version du hast, steht in aud-X unten links.
+**Ab Version 1.0.4 automatisch:** Jedes Mal, wenn du aud-X öffnest, schaut es im Hintergrund nach einer neuen Version. Gibt es eine, lädt aud-X sie sofort herunter (in deinen Download-Ordner, mit Prüfsumme gegen Manipulation) und zeigt oben rechts den Knopf **„Update … installieren“**.
+
+- **Windows / Mac:** Knopf klicken, das Setup öffnet sich. Projekt speichern, DAW schließen, im Setup auf „Weiter“.
+- **Linux:** Knopf klicken, aud-X installiert sich selbst. Danach die DAW neu starten.
+
+Ohne Internet oder wenn GitHub nicht erreichbar ist, passiert einfach nichts und aud-X fragt beim nächsten Öffnen wieder. aud-X sendet dabei keine Daten über dich, es fragt nur die Versionsnummer ab.
+
+**Noch Version 1.0.3 oder älter?** Dann einmal über den Download-Link oben 1.0.4 holen und drüberinstallieren, ab da geht es von selbst. Deine Projekte und Presets bleiben erhalten. Was sich geändert hat, steht unter [Versionen](https://github.com/kuan-x/aud-X/releases). Welche Version du hast, steht in aud-X unten links.
 
 ## Deinstallieren
 
